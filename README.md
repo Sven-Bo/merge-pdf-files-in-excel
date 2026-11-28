@@ -2,6 +2,8 @@
 
 Did you know you can use Python code to merge PDF files in Excel? In this video, I am going to show you how to merge multiple PDF files in Excel using Python. It is a real time saver and will allow you to quickly combine the files. For this particular tutorial, we will be using the Python libraries xlwings & PyPDF2 to combine the PDF Files in Microsoft Excel.
 
+> **Updated November 2026:** The video uses `PdfFileMerger` and `PdfFileReader` from PyPDF2. Both were removed in PyPDF2 3.0, and PyPDF2 itself is no longer maintained: its successor is [pypdf](https://pypdf.readthedocs.io/en/stable/). `pdfmerger.py` now uses `PdfWriter` from pypdf (`merger = PdfWriter()`, then `merger.append(...)` for each file). Install it with `pip install pypdf` (or `pip install -r requirements.txt`). The Excel file and the xlwings part work as shown in the video.
+
 ## Video Tutorial
 [![YouTube Video](https://img.youtube.com/vi/ZQeh7WVaFRQ/0.jpg)](https://youtu.be/ZQeh7WVaFRQ)
 
@@ -11,7 +13,7 @@ Did you know you can use Python code to merge PDF files in Excel? In this video,
 ## Requirements
 ```
 xlwings==0.23.0
-PyPDF2==1.26.0
+pypdf>=6.0.0
 ```
 
 ## Learn Excel Automation with Python
